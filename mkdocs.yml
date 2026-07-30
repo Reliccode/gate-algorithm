@@ -1,0 +1,44 @@
+site_name: GATE Algorithm
+site_description: Cost-aware, constraint-aware evaluation routing for expensive multi-stage optimization.
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.indexes
+    - content.code.copy
+markdown_extensions:
+  - admonition
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+nav:
+  - Home: index.md
+  - Concepts:
+      - Overview: concepts/overview.md
+      - Constraint kernel: concepts/constraint-kernel.md
+      - Evaluator DAG: concepts/evaluator-dag.md
+      - Allocation: concepts/allocation.md
+      - Auditability: concepts/auditability.md
+      - Metrics: concepts/metrics.md
+  - Architecture:
+      - System: architecture/system.md
+      - Data model: architecture/data-model.md
+      - Decisions:
+          - ADR-0001 Evaluator DAG: architecture/decisions/0001-evaluator-dag.md
+          - ADR-0002 Audit ledger: architecture/decisions/0002-append-only-audit-ledger.md
+  - Research:
+      - Assumptions: research/assumptions.md
+      - Claims and non-claims: research/claims-and-non-claims.md
+      - Related work: research/related-work.md
+      - Bibliography: research/bibliography.md
+      - Reproducibility: research/reproducibility.md
+  - Tutorials:
+      - Quickstart: tutorials/quickstart.md
+      - Custom evaluator: tutorials/custom-evaluator.md
+  - Reference:
+      - Configuration: reference/configuration.md
+      - Glossary: reference/glossary.md
