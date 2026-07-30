@@ -1,0 +1,8 @@
+{
+  "experiment": "toy-routing",
+  "seed": 42,
+  "candidate_count": 200,
+  "evaluation_budget": 30,
+  "elite_k": 10,
+  "notes": "Reference configuration. Not a publishable benchmark result."
+}
