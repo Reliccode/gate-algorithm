@@ -1,0 +1,21 @@
+name: Research question
+description: Propose a hypothesis, benchmark, or theoretical question
+title: "[research] "
+labels: [research]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Research question
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Existing evidence or related work
+  - type: textarea
+    id: experiment
+    attributes:
+      label: Proposed falsifiable experiment
+    validations:
+      required: true
